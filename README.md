@@ -14,7 +14,7 @@ Por questões de segurança e em respeito às políticas da empresa, esta versã
 
 Na versão original, o backend consultava bancos **MySQL**, por meio do **MySQL2**, e integrava serviços como **Google Analytics**, **UptimeRobot** e APIs das plataformas acompanhadas. Para disponibilizar esta demonstração, substituí essas consultas por um módulo local que gera métricas em memória e simula a disponibilidade dos serviços.
 
-Também removi as credenciais, as dependências dessas integrações e o fluxo de login e cadastro. A versão atual abre diretamente no painel, sem exigir banco de dados ou acesso aos sistemas da empresa. Os gráficos, filtros e a apresentação em TV foram preservados.
+Também removi as credenciais, as dependências dessas integrações. A versão atual abre diretamente no painel, sem exigir banco de dados ou acesso aos sistemas da empresa. Os gráficos, filtros e a apresentação em TV foram preservados.
 
 ## Tecnologias utilizadas
 
